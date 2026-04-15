@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Baker's Haven — Freshly Baked Happiness, Served All Day | Bachupally, Hyderabad</title>
+  <meta name="description" content="The Baker's Haven in Bachupally, Hyderabad — your neighborhood's go-to spot for premium cakes, burgers, pizzas, waffles, shakes & mocktails. Open till 11:30 PM." />
+  <meta name="keywords" content="bakery hyderabad, cakes bachupally, burgers pizza waffles, the bakers haven, bowrampet bakery, custom cakes hyderabad" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo-link">
+        <span class="logo-icon">🥐</span>
+        <div class="logo-text">
+          <span class="logo-main">The Baker's Haven</span>
+          <span class="logo-sub">Bachupally · Hyderabad</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="tel:+918374567252" class="btn-cta-nav" id="nav-cta">
+        <span>📞</span> Call Now
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#hero" class="mob-link">Home</a></li>
+      <li><a href="#menu" class="mob-link">Menu</a></li>
+      <li><a href="#reviews" class="mob-link">Reviews</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+      <li><a href="tel:+918374567252" class="mob-cta">📞 Call Now</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+
+    <!-- Floating food orbs -->
+    <div class="floating-food" id="food-cake">🎂</div>
+    <div class="floating-food" id="food-burger">🍔</div>
+    <div class="floating-food" id="food-pizza">🍕</div>
+    <div class="floating-food" id="food-waffle">🧇</div>
+    <div class="floating-food" id="food-shake">🥤</div>
+    <div class="floating-food" id="food-croissant">🥐</div>
+
+    <div class="hero-content">
+      <div class="hero-badge animate-in">
+        <span class="badge-dot"></span>
+        Open Now · Closes 11:30 PM
+      </div>
+
+      <h1 class="hero-title animate-in">
+        Where Fresh Bakes<br />
+        <em>Meet Bold Cravings</em>
+      </h1>
+
+      <p class="hero-sub animate-in">
+        Cakes, burgers, pizzas, waffles, shakes &amp; mocktails —<br class="hide-sm"/>
+        all under one roof in Bachupally, Hyderabad.
+      </p>
+
+      <div class="hero-btns animate-in">
+        <a href="tel:+918374567252" class="btn-primary" id="hero-call-btn">
+          <span class="btn-icon">📞</span>
+          <span>Order / Call Now</span>
+          <div class="btn-glow"></div>
+        </a>
+        <a href="https://maps.google.com?q=The+Baker%27s+Haven+Bachupally+Hyderabad" target="_blank" class="btn-secondary" id="hero-directions-btn">
+          <span class="btn-icon">📍</span>
+          <span>Get Directions</span>
+        </a>
+      </div>
+
+      <div class="hero-stats animate-in">
+        <div class="stat">
+          <span class="stat-num" data-target="500">0</span><span>+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="50">0</span><span>+</span>
+          <span class="stat-label">Menu Items</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="4">0</span><span>.8 ⭐</span>
+          <span class="stat-label">Avg. Rating</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" id="hero-visual">
+      <div class="hero-plate">
+        <div class="plate-glow"></div>
+        <div class="plate-ring"></div>
+        <div class="plate-img">
+          <img src="hero_food_spread.png" alt="Baker's Haven signature food spread" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="img-fallback">
+            <span>🎂</span><span>🍔</span><span>🍕</span>
+            <span>🧇</span><span>🥤</span><span>🍰</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       HIGHLIGHTS / SIGNATURE CARDS
+  ═══════════════════════════════════════════ -->
+  <section class="highlights" id="highlights">
+    <div class="container">
+      <div class="section-tag">Our Specialities</div>
+      <h2 class="section-title">Crafted With Love,<br /><em>Made to Crave</em></h2>
+      <p class="section-sub">Every item freshly made — from bakery classics to modern indulgences.</p>
+
+      <div class="highlights-grid">
+        <div class="highlight-card" data-delay="0">
+          <div class="card-icon-wrap">
+            <span class="card-icon">🎂</span>
+            <div class="card-icon-bg"></div>
+          </div>
+          <h3>Freshly Baked Cakes</h3>
+          <p>Black Currant, Honey Almond, Chocolate Truffle &amp; more — baked daily for every occasion.</p>
+          <div class="card-tag">Custom Orders Available</div>
+        </div>
+
+        <div class="highlight-card" data-delay="100">
+          <div class="card-icon-wrap">
+            <span class="card-icon">🍔</span>
+            <div class="card-icon-bg"></div>
+          </div>
+          <h3>Crispy Burgers</h3>
+          <p>Juicy patties, golden brioche buns, loaded with fresh toppings. Every bite hits different.</p>
+          <div class="card-tag">Bestseller</div>
+        </div>
+
+        <div class="highlight-card" data-delay="200">
+          <div class="card-icon-wrap">
+            <span class="card-icon">🍕</span>
+            <div class="card-icon-bg"></div>
+          </div>
+          <h3>Cheesy Pizzas</h3>
+          <p>Thin-crust perfection with generous toppings and that irresistible cheese pull.</p>
+          <div class="card-tag">Crowd Favourite</div>
+        </div>
+
+        <div class="highlight-card featured" data-delay="300">
+          <div class="card-icon-wrap">
+            <span class="card-icon">🧇</span>
+            <div class="card-icon-bg"></div>
+          </div>
+          <h3>Golden Waffles</h3>
+          <p>Crispy outside, fluffy inside — drizzled with caramel, berries &amp; whipped cream.</p>
+          <div class="card-tag">Must Try</div>
+        </div>
+
+        <div class="highlight-card" data-delay="400">
+          <div class="card-icon-wrap">
+            <span class="card-icon">🥤</span>
+            <div class="card-icon-bg"></div>
+          </div>
+          <h3>Thick Shakes</h3>
+          <p>Indulgent, creamy milkshakes in vanilla, chocolate, strawberry &amp; special flavours.</p>
+          <div class="card-tag">Seasonal Specials</div>
+        </div>
+
+        <div class="highlight-card" data-delay="500">
+          <div class="card-icon-wrap">
+            <span class="card-icon">🍹</span>
+            <div class="card-icon-bg"></div>
+          </div>
+          <h3>Refreshing Mocktails</h3>
+          <p>Vibrant, zingy, alcohol-free mocktails — perfect for any time of day.</p>
+          <div class="card-tag">New Flavours Added</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="about-bg-shape"></div>
+    <div class="container about-container about-single">
+      <div class="about-content">
+        <div class="section-tag">Our Story</div>
+        <h2 class="section-title">More Than a Bakery —<br /><em>A Neighbourhood Love</em></h2>
+        <div class="about-quote">
+          "From celebration cakes to evening burgers and waffles, The Baker's Haven brings together comfort, indulgence, and freshness in every bite."
+        </div>
+        <p class="about-body">
+          Nestled in the heart of SBI Colony, Bowrampet, we've become Bachupally's most-loved food destination. Whether you're celebrating a milestone, craving a late-night burger, or just stopping by for a waffle and shake — this is your place.
+        </p>
+        <p class="about-body">
+          We take pride in crafting everything fresh, every single day. Our pastry chefs bake before sunrise so you always get the softest breads, fluffiest cakes, and most indulgent desserts. And our kitchen stays alive until 11:30 PM — because great cravings don't have a curfew.
+        </p>
+        <div class="about-pills">
+          <span class="pill">🌈 LGBTQ+ Friendly</span>
+          <span class="pill">🎂 Custom Cakes</span>
+          <span class="pill">🕙 Open till 11:30 PM</span>
+          <span class="pill">🥡 Dine-in &amp; Takeaway</span>
+        </div>
+        <a href="tel:+918374567252" class="btn-primary">
+          <span>📞</span> Reserve Your Cake
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       MENU SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-tag">What We Serve</div>
+      <h2 class="section-title">The Menu That<br /><em>Makes You Stay</em></h2>
+      <p class="section-sub">Fresh, flavourful, and made to order — something for every craving.</p>
+
+      <div class="menu-tabs" id="menu-tabs">
+        <button class="tab active" data-cat="sandwiches">🥪 Sandwiches</button>
+        <button class="tab" data-cat="shakes">🥤 Milkshakes</button>
+        <button class="tab" data-cat="waffles">🧇 Waffles</button>
+        <button class="tab" data-cat="starters">🍟 Starters</button>
+        <button class="tab" data-cat="pizza">🍕 Pizza</button>
+        <button class="tab" data-cat="burgers">🍔 Burgers</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid">
+
+        <!-- ── GRILLED SANDWICHES ── -->
+        <div class="menu-card" data-cat="sandwiches">
+          <div class="menu-card-img"><span>🥪</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Classic Cheese Sandwich</h4>
+              <span class="menu-badge bestseller">⭐ Bestseller</span>
+            </div>
+            <p>Soft bread, melted cheese, grilled to golden perfection.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹60</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="sandwiches">
+          <div class="menu-card-img"><span>🥪</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Veg Club Sandwich</h4>
+              <span class="menu-badge">🌿 Veg</span>
+            </div>
+            <p>Layered with fresh veggies, cheese &amp; signature sauce on toasted bread.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹80</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="sandwiches">
+          <div class="menu-card-img"><span>🍗</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Chicken Sandwich</h4>
+              <span class="menu-badge hot">🔥 Hot</span>
+            </div>
+            <p>Tender chicken strips, lettuce, mayo &amp; cheese in a grilled bun.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹90</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="sandwiches">
+          <div class="menu-card-img"><span>🥪</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Double Decker Sandwich</h4>
+              <span class="menu-badge hot">🔥 Hot</span>
+            </div>
+            <p>Double-layered loaded sandwich with veggies, cheese &amp; sauces.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹110</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="sandwiches">
+          <div class="menu-card-img"><span>🧀</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Paneer Sandwich</h4>
+              <span class="menu-badge">🌿 Veg</span>
+            </div>
+            <p>Spiced paneer tikka with mint chutney &amp; grilled bread slices.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹80</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="sandwiches">
+          <div class="menu-card-img"><span>🌽</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Corn Cheese Griller</h4>
+              <span class="menu-badge bestseller">⭐ Bestseller</span>
+            </div>
+            <p>Sweet corn, melted cheese filling, pressed &amp; grilled to perfection.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹80</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── MILKSHAKES ── -->
+        <div class="menu-card" data-cat="shakes">
+          <div class="menu-card-img"><span>🍯</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Butterscotch Shake</h4>
+              <span class="menu-badge bestseller">⭐ Bestseller</span>
+            </div>
+            <p>Rich butterscotch ice cream blended thick with a caramel drizzle.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹79</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="shakes">
+          <div class="menu-card-img"><span>🍫</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Chocolate Shake</h4>
+              <span class="menu-badge hot">🔥 Hot</span>
+            </div>
+            <p>Dark chocolate ice cream blended smooth with cocoa richness.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹79</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="shakes">
+          <div class="menu-card-img"><span>🍓</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Strawberry Shake</h4>
+              <span class="menu-badge">🌸 Fresh</span>
+            </div>
+            <p>Fresh strawberry flavour blended with creamy ice cream.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹79</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="shakes">
+          <div class="menu-card-img"><span>🍦</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Vanilla Shake</h4>
+              <span class="menu-badge">🤍 Classic</span>
+            </div>
+            <p>Smooth, creamy classic vanilla shake — simple and satisfying.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹79</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="shakes">
+          <div class="menu-card-img"><span>🥭</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Mango Shake</h4>
+              <span class="menu-badge new">✨ Seasonal</span>
+            </div>
+            <p>Alphonso mango blended thick with chilled milk. Pure tropical bliss.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹79</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="shakes">
+          <div class="menu-card-img"><span>🍪</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Oreo Shake</h4>
+              <span class="menu-badge bestseller">⭐ Bestseller</span>
+            </div>
+            <p>Crushed Oreo cookies blended with vanilla ice cream &amp; cream topping.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹89</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="shakes">
+          <div class="menu-card-img"><span>🍫</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>KitKat Shake</h4>
+              <span class="menu-badge hot">🔥 Hot</span>
+            </div>
+            <p>KitKat bar blended with chocolate ice cream. Crunchy &amp; creamy.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹89</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="shakes">
+          <div class="menu-card-img"><span>☕</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Cold Coffee</h4>
+              <span class="menu-badge">☕ Coffee</span>
+            </div>
+            <p>Chilled brewed coffee blended with milk &amp; a hint of sweetness.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹79</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── WAFFLES ── -->
+        <div class="menu-card" data-cat="waffles">
+          <div class="menu-card-img"><span>🧇</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Plain Waffle</h4>
+              <span class="menu-badge">🤍 Classic</span>
+            </div>
+            <p>Crispy golden waffle served with butter &amp; honey. Simple perfection.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹59</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="waffles">
+          <div class="menu-card-img"><span>🍫</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Choco Waffle</h4>
+              <span class="menu-badge bestseller">⭐ Bestseller</span>
+            </div>
+            <p>Fluffy waffle drizzled with warm chocolate sauce &amp; whipped cream.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹79</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="waffles">
+          <div class="menu-card-img"><span>🍓</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Fruit Waffle</h4>
+              <span class="menu-badge new">✨ New</span>
+            </div>
+            <p>Golden waffle topped with fresh seasonal fruits &amp; cream.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹89</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="waffles">
+          <div class="menu-card-img"><span>🌰</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Nutella Waffle</h4>
+              <span class="menu-badge hot">🔥 Hot</span>
+            </div>
+            <p>Crispy waffle loaded with Nutella spread, banana slices &amp; cream.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹99</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── STARTERS ── -->
+        <div class="menu-card" data-cat="starters">
+          <div class="menu-card-img"><span>🍟</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>French Fries</h4>
+              <span class="menu-badge">🧂 Classic</span>
+            </div>
+            <p>Crispy golden fries, seasoned &amp; served hot. Perfect snack anytime.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹59</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="starters">
+          <div class="menu-card-img"><span>🌶️</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Peri Peri Fries</h4>
+              <span class="menu-badge bestseller">⭐ Bestseller</span>
+            </div>
+            <p>Fries tossed in bold peri-peri spice blend. Addictively spicy!</p>
+            <div class="menu-card-footer">
+              <span class="price">₹69</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="starters">
+          <div class="menu-card-img"><span>🍟</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Loaded Fries</h4>
+              <span class="menu-badge hot">🔥 Hot</span>
+            </div>
+            <p>Fries topped with cheese sauce, jalapeños &amp; special toppings.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹89</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="starters">
+          <div class="menu-card-img"><span>🥔</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Wedge Fries</h4>
+              <span class="menu-badge">🌿 Veg</span>
+            </div>
+            <p>Thick-cut potato wedges with herbs &amp; dipping sauce.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹79</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="starters">
+          <div class="menu-card-img"><span>🌽</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Corn In Cup</h4>
+              <span class="menu-badge">🌽 Snack</span>
+            </div>
+            <p>Sweet buttered corn kernels with masala &amp; lemon. Quick &amp; tasty.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹49</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── PIZZA ── -->
+        <div class="menu-card" data-cat="pizza">
+          <div class="menu-card-img"><span>🍕</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Margherita</h4>
+              <span class="menu-badge">🌿 Classic</span>
+            </div>
+            <p>Classic tomato base, fresh mozzarella &amp; fragrant basil leaves.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹119</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="pizza">
+          <div class="menu-card-img"><span>🍕</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Veg Farm Pizza</h4>
+              <span class="menu-badge">🌿 Veg</span>
+            </div>
+            <p>Loaded with bell peppers, onions, tomatoes &amp; sweet corn.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹149</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="pizza">
+          <div class="menu-card-img"><span>🧀</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Paneer Tikka Pizza</h4>
+              <span class="menu-badge bestseller">⭐ Bestseller</span>
+            </div>
+            <p>Spiced paneer tikka, onions &amp; capsicum on a tangy pizza base.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹169</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="pizza">
+          <div class="menu-card-img"><span>🍕</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Veggie Supreme</h4>
+              <span class="menu-badge hot">🔥 Hot</span>
+            </div>
+            <p>Everything veg — olives, mushrooms, corn, peppers &amp; extra cheese.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹179</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="pizza">
+          <div class="menu-card-img"><span>🍗</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Chicken Pizza</h4>
+              <span class="menu-badge hot">🔥 Hot</span>
+            </div>
+            <p>Juicy chicken chunks, onions &amp; capsicum on creamy pizza base.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹179</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="pizza">
+          <div class="menu-card-img"><span>🍗</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Chicken BBQ Pizza</h4>
+              <span class="menu-badge bestseller">⭐ Bestseller</span>
+            </div>
+            <p>Smoky BBQ sauce, grilled chicken &amp; caramelised onions. Bold flavour.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹189</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── BURGERS ── -->
+        <div class="menu-card" data-cat="burgers">
+          <div class="menu-card-img"><span>🍔</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Veg Burger</h4>
+              <span class="menu-badge">🌿 Veg</span>
+            </div>
+            <p>Crispy veggie patty, lettuce, tomato &amp; mayo in a soft sesame bun.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹79</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="burgers">
+          <div class="menu-card-img"><span>🍔</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Crispy Veg Burger</h4>
+              <span class="menu-badge bestseller">⭐ Bestseller</span>
+            </div>
+            <p>Extra crispy veggie patty with cheese, jalapeños &amp; tangy sauce.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹99</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="burgers">
+          <div class="menu-card-img"><span>🍗</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Chicken Burger</h4>
+              <span class="menu-badge hot">🔥 Hot</span>
+            </div>
+            <p>Juicy chicken patty, fresh lettuce, tomato &amp; signature mayo.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹109</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="burgers">
+          <div class="menu-card-img"><span>🍔</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Chicken Cheese Burger</h4>
+              <span class="menu-badge bestseller">⭐ Bestseller</span>
+            </div>
+            <p>Chicken patty loaded with extra cheese &amp; special sauce. A must try.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹129</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="burgers">
+          <div class="menu-card-img"><span>🍔</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Double Chicken Burger</h4>
+              <span class="menu-badge hot">🔥 Hot</span>
+            </div>
+            <p>Double the patty, double the flavour. Cheese &amp; crispy onions.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹149</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="burgers">
+          <div class="menu-card-img"><span>🌶️</span></div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h4>Spicy Chicken Burger</h4>
+              <span class="menu-badge new">✨ New</span>
+            </div>
+            <p>Fiery spiced chicken patty with chilli sauce &amp; pickled jalapeños.</p>
+            <div class="menu-card-footer">
+              <span class="price">₹119</span>
+              <a href="tel:+918374567252" class="menu-order-btn">Order</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="menu-cta">
+        <p>Looking for something custom? We take special orders!</p>
+        <a href="tel:+918374567252" class="btn-primary">📞 Talk to Us for Custom Orders</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════════ -->
+  <section class="testimonials" id="reviews">
+    <div class="testimonials-bg"></div>
+    <div class="container">
+      <div class="section-tag">What Guests Say</div>
+      <h2 class="section-title">Real Reviews,<br /><em>Real Happiness</em></h2>
+
+      <div class="review-stars-big">★★★★★ <span>4.8 on Google</span></div>
+
+      <div class="testimonials-slider" id="testimonials-slider">
+        <div class="testimonial-track" id="testimonial-track">
+          <!-- Review 1 -->
+          <div class="testimonial-card">
+            <div class="tcard-top">
+              <div class="reviewer-avatar">DK</div>
+              <div class="reviewer-info">
+                <strong>Deepu Kala</strong>
+                <div class="stars">★★★★★</div>
+              </div>
+              <div class="google-badge">G</div>
+            </div>
+            <p class="tcard-text">
+              "Absolutely fantastic place for all cakes and bakery items. We ordered Black Currant and Honey Almond cakes and both tasted too good. Guests loved the taste, smoothness, and creaminess."
+            </p>
+            <div class="tcard-tag">🎂 Cakes</div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="testimonial-card">
+            <div class="tcard-top">
+              <div class="reviewer-avatar">LM</div>
+              <div class="reviewer-info">
+                <strong>Lavina Margi</strong>
+                <div class="stars">★★★★★</div>
+              </div>
+              <div class="google-badge">G</div>
+            </div>
+            <p class="tcard-text">
+              "I ordered a 2 kg cake — it was absolutely delicious and beautifully made. The taste, freshness, and decoration were perfect. The staff and bakery manager were very friendly."
+            </p>
+            <div class="tcard-tag">🎂 Custom Cake</div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="testimonial-card">
+            <div class="tcard-top">
+              <div class="reviewer-avatar">GG</div>
+              <div class="reviewer-info">
+                <strong>Gouthamgambier Gambier</strong>
+                <div class="stars">★★★★★</div>
+              </div>
+              <div class="google-badge">G</div>
+            </div>
+            <p class="tcard-text">
+              "The sandwich was really fresh and tasty. Bread was soft, fillings were generous, and the flavors were well balanced. Served hot and neatly packed. Worth the price."
+            </p>
+            <div class="tcard-tag">🥪 Sandwiches</div>
+          </div>
+
+          <!-- Review 4 (filler for design) -->
+          <div class="testimonial-card">
+            <div class="tcard-top">
+              <div class="reviewer-avatar">RP</div>
+              <div class="reviewer-info">
+                <strong>Rahul P.</strong>
+                <div class="stars">★★★★★</div>
+              </div>
+              <div class="google-badge">G</div>
+            </div>
+            <p class="tcard-text">
+              "Best burgers and waffles in the area! The portion sizes are generous and the food is always fresh. Love the cozy atmosphere too. My family visits every weekend."
+            </p>
+            <div class="tcard-tag">🍔 Burgers</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slider-controls">
+        <button class="slider-btn" id="prev-btn" aria-label="Previous">‹</button>
+        <div class="slider-dots" id="slider-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <button class="slider-btn" id="next-btn" aria-label="Next">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       WHY CUSTOMERS LOVE US
+  ═══════════════════════════════════════════ -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="section-tag">Why Choose Us</div>
+      <h2 class="section-title">Why Customers<br /><em>Keep Coming Back</em></h2>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">🌅</div>
+          <h4>Freshly Made Every Day</h4>
+          <p>Our kitchen starts before sunrise — so everything on your plate is fresh, never frozen.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🎂</div>
+          <h4>Custom Celebration Cakes</h4>
+          <p>Tell us your vision. We craft personalised cakes for birthdays, anniversaries, and more.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🍽️</div>
+          <h4>Wide Menu Range</h4>
+          <p>From breakfast pastries to late-night burgers — one spot covers every craving, every mood.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">😊</div>
+          <h4>Friendly, Warm Service</h4>
+          <p>Our team treats you like family. Expect smiles, quick service, and genuine care.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🏠</div>
+          <h4>Dine-in &amp; Takeaway</h4>
+          <p>Cozy seats for a relaxed meal, or quick packing for on-the-go. Your choice, every time.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🌙</div>
+          <h4>Open Till 11:30 PM</h4>
+          <p>Late cravings? We've got you covered. Our kitchen stays warm long after dark.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🌈</div>
+          <h4>LGBTQ+ Friendly Space</h4>
+          <p>Everyone is welcome here. A safe, inclusive space where all are celebrated.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">📍</div>
+          <h4>Heart of Bachupally</h4>
+          <p>Conveniently located in SBI Colony,  Bowrampet — easy to find and worth every trip.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ═══════════════════════════════════════════
+       LOCATION + CONTACT
+  ═══════════════════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="contact-warm-bg"></div>
+    <div class="container">
+      <div class="section-tag">Find Us</div>
+      <h2 class="section-title">Come Visit Us<br /><em>We're Waiting!</em></h2>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <div class="contact-detail">
+              <h4>Our Address</h4>
+              <p>SBI Colony Bowrampet, Plot No 90,<br />Bachupally, Hyderabad,<br />Telangana 500090</p>
+              <small>Map Code: G9RV+F4 Hyderabad</small>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <div class="contact-detail">
+              <h4>Call Us</h4>
+              <p><a href="tel:+918374567252">083745 67252</a></p>
+              <small>Also for custom cake orders</small>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon">🕙</div>
+            <div class="contact-detail">
+              <h4>Opening Hours</h4>
+              <p>Open All Days</p>
+              <p class="open-tag">🟢 Open · Closes 11:30 PM</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon">🏷️</div>
+            <div class="contact-detail">
+              <h4>What We Offer</h4>
+              <p>Bakery · Pizza · Burger · Waffles · Shakes · Mocktails</p>
+              <p>🌈 LGBTQ+ Friendly</p>
+            </div>
+          </div>
+
+          <div class="contact-btns">
+            <a href="tel:+918374567252" class="btn-primary" id="contact-call-btn">
+              <span>📞</span> Call Now
+            </a>
+            <a href="https://maps.google.com?q=SBI+Colony+Bowrampet+Plot+No+90+Bachupally+Hyderabad+Telangana+500090" target="_blank" class="btn-secondary" id="contact-directions-btn">
+              <span>📍</span> Get Directions
+            </a>
+          </div>
+        </div>
+
+        <div class="map-container">
+          <div class="map-placeholder">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.6!2d78.3972!3d17.5578!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDMzJzI4LjEiTiA3OMKwMjMnNTAuMCJF!5e0!3m2!1sen!2sin!4v1699999999999!5m2!1sen!2sin"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="The Baker's Haven location map">
+            </iframe>
+          </div>
+          <div class="map-card-label">
+            <span>📍</span>
+            <div>
+              <strong>The Baker's Haven</strong>
+              <small>SBI Colony, Bachupally, Hyderabad</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <script src="app.js"></script>
+</body>
+</html>

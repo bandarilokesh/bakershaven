@@ -203,6 +203,16 @@ ul { list-style: none; }
 
 .logo-icon { font-size: 1.8rem; }
 
+.logo-img {
+  height: 54px;
+  width: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid rgba(196,114,26,.4);
+  box-shadow: 0 4px 12px rgba(44,21,3,.3);
+  background-color: #fff;
+}
+
 .logo-text {
   display: flex;
   flex-direction: column;
